@@ -51,10 +51,10 @@ I am a third-year Computer Engineering undergraduate at **King Mongkut's Institu
 
 ---
 
-### 4. AIHack Thailand 2026 & Credit-Risk ML/DL Course Project *(Machine Learning)*
+### 4. Credit-Risk ML/DL Modeling — BNPL Dataset *(Machine Learning Course Project)*
 `Python` · `Scikit-learn` · `PyTorch`
-- Participated in **AIHack Thailand 2026**, practicing data preprocessing, feature engineering, model validation, and ensemble workflows on tabular data under competition time limits.
-- Built a credit-risk classification and regression project (BNPL dataset), comparing multiple classical machine learning and neural network models to evaluate predictive performance.
+- Built an end-to-end machine learning pipeline for credit-score prediction and default-risk classification, covering data preprocessing, feature selection, and train/test evaluation.
+- Implemented and compared classical machine learning models (tree-based ensembles, SVM, k-NN, clustering) and neural networks (MLP) to evaluate predictive performance.
 
 ---
 
